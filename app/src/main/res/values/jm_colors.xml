@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Bảng màu lấy trực tiếp từ ảnh thiết kế Figma (đọc giá trị pixel).
+     Tiền tố jm_ để không trùng tên với file colors.xml của project. -->
+<resources>
+    <color name="jm_primary">#1A56DB</color>          <!-- nút lọc, liên kết, icon chính -->
+    <color name="jm_primary_dark">#0040B1</color>     <!-- nút hành động (Chỉ đường, Ứng tuyển), chip đang chọn -->
+    <color name="jm_radar">#5182EF</color>            <!-- thẻ Live Radar -->
+    <color name="jm_sky">#0C8CE9</color>              <!-- icon và chữ khoảng cách -->
+    <color name="jm_text_primary">#293145</color>
+    <color name="jm_text_secondary">#647382</color>
+    <color name="jm_bg_screen">#F2F3FF</color>        <!-- nền màn hình -->
+    <color name="jm_bg_input">#E2E7FF</color>         <!-- nền ô tìm kiếm, nút phụ -->
+    <color name="jm_bg_chip">#EAEDFF</color>          <!-- nền chip tag -->
+    <color name="jm_border">#DBE1FF</color>           <!-- viền thẻ, viền chip -->
+    <color name="jm_white">#FFFFFF</color>
+    <color name="jm_salary_bg">#C0FDE0</color>        <!-- nền chip lương -->
+    <color name="jm_salary_text">#00712F</color>
+    <color name="jm_accent_green">#7FFC97</color>     <!-- ô icon lương, chip Nhanh nhất -->
+    <color name="jm_match_bg">#C0DCFF</color>         <!-- nền chip % phù hợp -->
+    <color name="jm_error">#BA1A1A</color>            <!-- Còn 5 ngày -->
+    <color name="jm_error_bg">#FFDAD6</color>
+    <color name="jm_hot">#FF2D55</color>              <!-- Xu hướng hot -->
+    <color name="jm_category_icon">#AEAAFF</color>    <!-- icon ngành nghề nổi bật -->
+</resources>

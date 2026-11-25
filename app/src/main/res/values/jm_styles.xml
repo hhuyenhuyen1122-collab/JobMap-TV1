@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Theme dùng Material3 như slide Style & Theme (Theme.Material3.Light) -->
+    <style name="JM.Theme" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/jm_primary</item>
+        <item name="colorOnPrimary">@color/jm_white</item>
+        <item name="android:windowBackground">@color/jm_bg_screen</item>
+        <item name="android:statusBarColor">@color/jm_white</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:textColorPrimary">@color/jm_text_primary</item>
+    </style>
+
+    <!-- Kiểu chữ -->
+    <style name="JM.Text" parent="">
+        <item name="android:textColor">@color/jm_text_primary</item>
+        <item name="android:textSize">14sp</item>
+    </style>
+    <style name="JM.Text.Heading" parent="JM.Text">
+        <item name="android:textSize">22sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="JM.Text.Section" parent="JM.Text">
+        <item name="android:textSize">16sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="JM.Text.Title" parent="JM.Text">
+        <item name="android:textSize">16sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="JM.Text.Caption" parent="JM.Text">
+        <item name="android:textSize">12sp</item>
+        <item name="android:textColor">@color/jm_text_secondary</item>
+    </style>
+    <style name="JM.Text.Link" parent="JM.Text">
+        <item name="android:textSize">13sp</item>
+        <item name="android:textColor">@color/jm_primary</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <!-- Chip -->
+    <style name="JM.Chip" parent="JM.Text">
+        <item name="android:textSize">12sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:paddingLeft">10dp</item>
+        <item name="android:paddingRight">10dp</item>
+        <item name="android:paddingTop">4dp</item>
+        <item name="android:paddingBottom">4dp</item>
+        <item name="android:gravity">center</item>
+    </style>
+    <style name="JM.Chip.Salary" parent="JM.Chip">
+        <item name="android:background">@drawable/jm_bg_chip_salary</item>
+        <item name="android:textColor">@color/jm_salary_text</item>
+    </style>
+    <style name="JM.Chip.Match" parent="JM.Chip">
+        <item name="android:background">@drawable/jm_bg_chip_match</item>
+        <item name="android:textColor">@color/jm_primary_dark</item>
+    </style>
+    <style name="JM.Chip.Tag" parent="JM.Chip">
+        <item name="android:background">@drawable/jm_bg_chip_tag</item>
+        <item name="android:textColor">@color/jm_text_secondary</item>
+        <item name="android:textStyle">normal</item>
+    </style>
+    <style name="JM.Chip.Filter" parent="JM.Chip">
+        <item name="android:background">@drawable/jm_bg_chip_filter</item>
+        <item name="android:textColor">@color/jm_chip_text</item>
+        <item name="android:paddingLeft">14dp</item>
+        <item name="android:paddingRight">14dp</item>
+        <item name="android:paddingTop">7dp</item>
+        <item name="android:paddingBottom">7dp</item>
+    </style>
+
+    <!-- Nút -->
+    <style name="JM.Button.Primary" parent="Widget.Material3.Button">
+        <item name="backgroundTint">@color/jm_primary_dark</item>
+        <item name="android:textColor">@color/jm_white</item>
+        <item name="cornerRadius">@dimen/jm_radius_button</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:minHeight">@dimen/jm_button_height</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+    </style>
+    <style name="JM.Button.Tonal" parent="Widget.Material3.Button">
+        <item name="backgroundTint">@color/jm_bg_input</item>
+        <item name="android:textColor">@color/jm_primary_dark</item>
+        <item name="cornerRadius">@dimen/jm_radius_button</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:minHeight">@dimen/jm_button_height</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+    </style>
+    <style name="JM.Button.Outline" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="strokeColor">@color/jm_border</item>
+        <item name="android:textColor">@color/jm_primary_dark</item>
+        <item name="cornerRadius">@dimen/jm_radius_button</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:minHeight">@dimen/jm_button_height</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+    </style>
+</resources>

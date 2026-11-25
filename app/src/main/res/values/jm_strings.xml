@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="jm_search_hint">Tìm vị trí, công nghệ, công ty...</string>
+    <string name="jm_greeting_sub">Khám phá cơ hội việc làm gần bạn</string>
+    <string name="jm_featured_categories">Ngành nghề nổi bật</string>
+    <string name="jm_see_all">Tất cả</string>
+    <string name="jm_ai_suggest">Gợi ý AI cho bạn</string>
+    <string name="jm_new_today">Việc làm mới hôm nay</string>
+    <string name="jm_view_all">Xem tất cả</string>
+    <string name="jm_open_map_now">Mở bản đồ ngay</string>
+    <string name="jm_apply_quick">Ứng tuyển nhanh</string>
+    <string name="jm_apply_now">Ứng tuyển ngay</string>
+    <string name="jm_view_detail">Xem chi tiết</string>
+    <string name="jm_directions">Chỉ đường</string>
+    <string name="jm_route">Lộ trình</string>
+    <string name="jm_filter_title">Bộ lọc tìm kiếm</string>
+    <string name="jm_reset">Đặt lại</string>
+    <string name="jm_loading_more">Đang tải thêm việc làm...</string>
+    <string name="jm_no_result">Không tìm thấy việc làm phù hợp</string>
+    <string name="jm_error_network">Không kết nối được máy chủ. Vui lòng thử lại.</string>
+    <string name="jm_saved_title">Việc làm đã lưu</string>
+    <string name="jm_job_detail_title">Chi tiết việc làm</string>
+    <string name="jm_company_location_title">Vị trí công ty</string>
+    <string name="jm_map_title">Bản đồ việc làm</string>
+    <string name="jm_nearby_title">Việc làm gần bạn</string>
+    <string name="jm_permission_denied">Chưa có quyền vị trí. Đang dùng vị trí mặc định (Quận 1, TP.HCM).</string>
+</resources>

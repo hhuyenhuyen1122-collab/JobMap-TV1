@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Thanh điều hướng dưới theo Figma: Trang chủ, Tìm việc, Bản đồ, Đã lưu, Hồ sơ -->
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_home"
+        android:icon="@drawable/jm_ic_home"
+        android:title="Trang chủ" />
+    <item
+        android:id="@+id/nav_jobs"
+        android:icon="@drawable/jm_ic_work"
+        android:title="Tìm việc" />
+    <item
+        android:id="@+id/nav_map"
+        android:icon="@drawable/jm_ic_map"
+        android:title="Bản đồ" />
+    <item
+        android:id="@+id/nav_saved"
+        android:icon="@drawable/jm_ic_bookmark"
+        android:title="Đã lưu" />
+    <item
+        android:id="@+id/nav_profile"
+        android:icon="@drawable/jm_ic_person"
+        android:title="Hồ sơ" />
+</menu>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="jm_screen_padding">16dp</dimen>
+    <dimen name="jm_radius_card">12dp</dimen>
+    <dimen name="jm_radius_chip">8dp</dimen>
+    <dimen name="jm_radius_button">12dp</dimen>
+    <dimen name="jm_button_height">44dp</dimen>
+    <dimen name="jm_logo_size">44dp</dimen>
+    <dimen name="jm_icon_size">20dp</dimen>
+</resources>
