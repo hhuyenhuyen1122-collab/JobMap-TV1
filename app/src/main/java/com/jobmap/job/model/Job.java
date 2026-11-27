@@ -89,4 +89,15 @@ public class Job implements Serializable {
 
     /** Thêm một nhãn (tag) và trả về chính đối tượng, dùng khi dựng dữ liệu mẫu. */
     public Job tag(String tag) { this.tags.add(tag); return this; }
+    public Job copy() {
+        Job c = new Job();
+        c.id = id; c.title = title; c.companyName = companyName; c.companyLogoUrl = companyLogoUrl;
+        c.companyId = companyId; c.companyAddress = companyAddress; c.companyRating = companyRating;
+        c.salaryMin = salaryMin; c.salaryMax = salaryMax; c.jobType = jobType; c.workMode = workMode;
+        c.experienceLevel = experienceLevel; c.industry = industry; c.address = address;
+        c.lat = lat; c.lng = lng; c.distanceKm = distanceKm; c.postedAt = postedAt; c.deadline = deadline;
+        c.description = description; c.requirements = requirements; c.benefits = benefits;
+        c.matchPercent = matchPercent; c.tags = new ArrayList<>(tags);
+        return c;
+    }
 }

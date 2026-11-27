@@ -9,7 +9,6 @@ import android.widget.TextView;
 
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
-import androidx.appcompat.app.AppCompatActivity;
 import androidx.fragment.app.Fragment;
 
 import com.google.android.material.bottomnavigation.BottomNavigationView;
@@ -21,7 +20,7 @@ import com.jobmap.job.ui.HostNavigator;
 import com.jobmap.job.ui.JobListFragment;
 import com.jobmap.map.MapJobsFragment;
 
-public class MainActivity extends AppCompatActivity implements HostNavigator {
+public class MainActivity extends BaseActivity implements HostNavigator {
 
     private BottomNavigationView bottomNav;
 
@@ -30,6 +29,12 @@ public class MainActivity extends AppCompatActivity implements HostNavigator {
      * của BottomNavigationView không chạy lại và ghi đè fragment bằng filter rỗng.
      */
     private boolean suppressNav = false;
+
+    /** BottomNavigationView tự chừa phần thanh điều hướng của máy nên không cần padding đáy. */
+    @Override
+    protected boolean padBottom() {
+        return false;
+    }
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
