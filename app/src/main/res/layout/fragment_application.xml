@@ -1,0 +1,308 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF">
+
+    <!--
+        PHẦN 1: TIÊU ĐỀ MÀN HÌNH
+        Hiển thị tên màn hình Đơn Ứng Tuyển.
+    -->
+    <TextView
+        android:id="@+id/tvApplicationTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="20dp"
+        android:layout_marginTop="24dp"
+        android:text="@string/app_application_title"
+        android:textColor="#172B4D"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!--
+        PHẦN 2: Ô TÌM KIẾM
+        Người dùng nhập tên công việc hoặc công ty.
+        Hiện tại chỉ thiết kế giao diện.
+        Chức năng tìm kiếm sẽ viết bằng Java sau.
+    -->
+    <EditText
+        android:id="@+id/edtSearchApplication"
+        android:layout_width="0dp"
+        android:layout_height="48dp"
+        android:layout_marginStart="20dp"
+        android:layout_marginTop="20dp"
+        android:layout_marginEnd="12dp"
+        android:background="@drawable/bg_application_search"
+        android:hint="@string/app_application_search_hint"
+        android:inputType="text"
+        android:paddingStart="12dp"
+        android:paddingEnd="12dp"
+        android:singleLine="true"
+        android:textColor="#172B4D"
+        android:textColorHint="#8A97AA"
+        android:textSize="14sp"
+        android:importantForAutofill="no"
+        app:layout_constraintEnd_toStartOf="@id/btnFilterApplication"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvApplicationTitle" />
+
+    <!--
+        PHẦN 3: NÚT BỘ LỌC
+        Tạm dùng ký tự làm biểu tượng.
+        Chưa xử lý sự kiện nhấn.
+    -->
+    <TextView
+        android:id="@+id/btnFilterApplication"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:layout_marginEnd="20dp"
+        android:gravity="center"
+        android:text="@string/app_application_filter_icon"
+        android:textColor="#172B4D"
+        android:textSize="24sp"
+        app:layout_constraintBottom_toBottomOf="@id/edtSearchApplication"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@id/edtSearchApplication" />
+
+    <!--
+        PHẦN 4: THỐNG KÊ ĐƠN ỨNG TUYỂN
+
+        LinearLayout horizontal: xếp 3 ô nằm ngang.
+        layout_weight=1: chia đều chiều rộng.
+
+        Số liệu hiện tại chỉ để xem giao diện.
+        Sau này Java sẽ lấy dữ liệu từ API.
+    -->
+    <LinearLayout
+        android:id="@+id/layoutApplicationStats"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="20dp"
+        android:layout_marginTop="20dp"
+        android:layout_marginEnd="20dp"
+        android:orientation="horizontal"
+        android:baselineAligned="false"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/edtSearchApplication">
+
+        <!-- Ô 1: THEO DÕI -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginEnd="6dp"
+            android:background="@drawable/bg_application_search"
+            android:orientation="vertical"
+            android:padding="12dp">
+
+            <!-- Tên chỉ số -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Theo dõi"
+                android:textColor="#65758B"
+                android:textSize="12sp" />
+
+            <!--
+                Số đơn đang theo dõi.
+                ID dùng để cập nhật dữ liệu bằng Java.
+            -->
+            <TextView
+                android:id="@+id/tvApplicationTrackingCount"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="@string/application_stat_unavailable"
+                android:textColor="#172B4D"
+                android:textSize="22sp"
+                android:textStyle="bold" />
+
+        </LinearLayout>
+
+        <!-- Ô 2: MỚI ĐÂY -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginStart="6dp"
+            android:layout_marginEnd="6dp"
+            android:background="@drawable/bg_application_search"
+            android:orientation="vertical"
+            android:padding="12dp">
+
+            <!-- Tên chỉ số -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Mới đây"
+                android:textColor="#65758B"
+                android:textSize="12sp" />
+
+            <!-- Số đơn mới -->
+            <TextView
+                android:id="@+id/tvApplicationRecentCount"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="@string/application_stat_unavailable"
+                android:textColor="#172B4D"
+                android:textSize="22sp"
+                android:textStyle="bold" />
+
+        </LinearLayout>
+
+        <!-- Ô 3: PHẢN HỒI -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginStart="6dp"
+            android:background="@drawable/bg_application_search"
+            android:orientation="vertical"
+            android:padding="12dp">
+
+            <!-- Tên chỉ số -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Phản hồi"
+                android:textColor="#65758B"
+                android:textSize="12sp" />
+
+            <!-- Tỷ lệ phản hồi từ nhà tuyển dụng -->
+            <TextView
+                android:id="@+id/tvApplicationResponseRate"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="@string/application_stat_unavailable"
+                android:textColor="#172B4D"
+                android:textSize="22sp"
+                android:textStyle="bold" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <!--
+        PHẦN 5: CÁC TAB TRẠNG THÁI ỨNG TUYỂN
+
+        HorizontalScrollView cho phép cuộn ngang.
+        Java sẽ xử lý chức năng lọc sau.
+    -->
+    <HorizontalScrollView
+        android:id="@+id/scrollApplicationTabs"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="20dp"
+        android:layout_marginTop="20dp"
+        android:layout_marginEnd="20dp"
+        android:scrollbars="none"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/layoutApplicationStats">
+
+        <!-- Chứa 4 tab nằm ngang -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <!-- Tab 1: Tất cả (đang chọn) -->
+            <TextView
+                android:id="@+id/tabApplicationAll"
+                android:layout_width="wrap_content"
+                android:layout_height="40dp"
+                android:layout_marginEnd="8dp"
+                android:background="@drawable/bg_application_tab_selected"
+                android:gravity="center"
+                android:paddingStart="16dp"
+                android:paddingEnd="16dp"
+                android:text="Tất cả (8)"
+                android:textColor="#FFFFFF"
+                android:textSize="13sp"
+                android:textStyle="bold" />
+
+            <!-- Tab 2: Đang xử lý -->
+            <TextView
+                android:id="@+id/tabApplicationProcessing"
+                android:layout_width="wrap_content"
+                android:layout_height="40dp"
+                android:layout_marginEnd="8dp"
+                android:background="@drawable/bg_application_tab_normal"
+                android:gravity="center"
+                android:paddingStart="16dp"
+                android:paddingEnd="16dp"
+                android:text="Đang xử lý (2)"
+                android:textColor="#172B4D"
+                android:textSize="13sp" />
+
+            <!-- Tab 3: Phỏng vấn -->
+            <TextView
+                android:id="@+id/tabApplicationInterview"
+                android:layout_width="wrap_content"
+                android:layout_height="40dp"
+                android:layout_marginEnd="8dp"
+                android:background="@drawable/bg_application_tab_normal"
+                android:gravity="center"
+                android:paddingStart="16dp"
+                android:paddingEnd="16dp"
+                android:text="Phỏng vấn (1)"
+                android:textColor="#172B4D"
+                android:textSize="13sp" />
+
+            <!-- Tab 4: Kết quả -->
+            <TextView
+                android:id="@+id/tabApplicationResult"
+                android:layout_width="wrap_content"
+                android:layout_height="40dp"
+                android:background="@drawable/bg_application_tab_normal"
+                android:gravity="center"
+                android:paddingStart="16dp"
+                android:paddingEnd="16dp"
+                android:text="Kết quả"
+                android:textColor="#172B4D"
+                android:textSize="13sp" />
+
+        </LinearLayout>
+
+    </HorizontalScrollView>
+
+
+    <!-- Nút ứng tuyển thử bằng CV giả -->
+    <Button
+        android:id="@+id/btnOpenApply"
+        android:layout_width="0dp"
+        android:layout_height="48dp"
+        android:layout_marginStart="20dp"
+        android:layout_marginTop="12dp"
+        android:layout_marginEnd="20dp"
+        android:text="Ứng tuyển thử"
+        android:textAllCaps="false"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#2563EB"
+        app:layout_constraintTop_toBottomOf="@id/scrollApplicationTabs"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+
+    <!-- Danh sách đơn ứng tuyển -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvApplications"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginTop="16dp"
+        android:clipToPadding="false"
+        android:paddingBottom="16dp"
+        app:layout_constraintTop_toBottomOf="@id/btnOpenApply"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

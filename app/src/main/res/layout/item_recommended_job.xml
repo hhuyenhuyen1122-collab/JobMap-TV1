@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginHorizontal="16dp"
+    android:layout_marginTop="12dp"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="@drawable/bg_recommended_job">
+
+    <!-- Tên công việc -->
+    <TextView
+        android:id="@+id/tvRecommendJobTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Android Developer Intern"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="#172B4D" />
+
+    <!-- Tên công ty -->
+    <TextView
+        android:id="@+id/tvRecommendCompanyName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:text="Công ty ABC"
+        android:textSize="14sp"
+        android:textColor="#65758B" />
+
+    <!-- Khoảng cách đến công ty -->
+    <TextView
+        android:id="@+id/tvRecommendDistance"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:text="Khoảng cách: 3.5 km"
+        android:textSize="13sp"
+        android:textColor="#65758B" />
+
+    <!-- Khu vực hiển thị điểm phù hợp -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Mức độ phù hợp"
+            android:textSize="14sp"
+            android:textColor="#172B4D" />
+
+        <!-- Phần trăm phù hợp -->
+        <TextView
+            android:id="@+id/tvMatchScore"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="100%"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#16A34A" />
+
+    </LinearLayout>
+
+    <!-- Thanh hiển thị mức độ phù hợp -->
+    <ProgressBar
+        android:id="@+id/pbMatchScore"
+        style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="match_parent"
+        android:layout_height="8dp"
+        android:layout_marginTop="8dp"
+        android:max="100"
+        android:progress="100"
+        android:progressTint="#16A34A"
+        android:progressBackgroundTint="#E2E8F0" />
+
+</LinearLayout>

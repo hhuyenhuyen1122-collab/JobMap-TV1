@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="#FFFFFF">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- Tiêu đề màn hình -->
+        <TextView
+            android:id="@+id/tvApplyTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Ứng tuyển công việc"
+            android:textColor="#172B4D"
+            android:textSize="22sp"
+            android:textStyle="bold" />
+
+        <!-- Thông tin công việc -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:background="@drawable/bg_application_item"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Thông tin công việc"
+                android:textColor="#65758B"
+                android:textSize="13sp" />
+
+            <TextView
+                android:id="@+id/tvApplyJobTitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:text="Nhân viên IT Support"
+                android:textColor="#172B4D"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tvApplyCompanyName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="Công ty ABC"
+                android:textColor="#65758B"
+                android:textSize="14sp" />
+
+        </LinearLayout>
+
+        <!-- Khu vực chọn CV -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="28dp"
+            android:text="Chọn CV ứng tuyển"
+            android:textColor="#172B4D"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/bg_application_search"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <RadioGroup
+                android:id="@+id/rgApplyCV"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <RadioButton
+                    android:id="@+id/rbApplyCV1"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="CV IT Support (CV mẫu)"
+                    android:textColor="#172B4D"
+                    android:textSize="14sp"
+                    android:checked="true" />
+
+                <RadioButton
+                    android:id="@+id/rbApplyCV2"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:text="CV Java Developer (CV mẫu)"
+                    android:textColor="#172B4D"
+                    android:textSize="14sp" />
+
+            </RadioGroup>
+
+        </LinearLayout>
+
+        <!-- Ghi chú CV giả -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="Hiện tại sử dụng CV mẫu. Sau khi kết nối API của TV1, danh sách CV sẽ được lấy từ tài khoản của bạn."
+            android:textColor="#65758B"
+            android:textSize="12sp" />
+
+        <!-- Nút ứng tuyển -->
+        <Button
+            android:id="@+id/btnSubmitApplication"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginTop="32dp"
+            android:text="Ứng tuyển ngay"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#2563EB"
+            android:textSize="16sp" />
+
+        <!-- Nút hủy -->
+        <Button
+            android:id="@+id/btnCancelApplication"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginTop="8dp"
+            android:text="Hủy"
+            android:textAllCaps="false"
+            android:textColor="#172B4D"
+            android:backgroundTint="#E9EEF5"
+            android:textSize="14sp" />
+
+    </LinearLayout>
+
+</ScrollView>

@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginStart="20dp"
+    android:layout_marginEnd="20dp"
+    android:layout_marginTop="12dp"
+    android:padding="16dp"
+    android:orientation="vertical"
+    android:background="@drawable/bg_application_item">
+
+    <!-- Tên vị trí ứng tuyển -->
+    <TextView
+        android:id="@+id/tvJobTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Nhân viên IT Support"
+        android:textColor="#172B4D"
+        android:textSize="16sp"
+        android:textStyle="bold" />
+
+    <!-- Tên công ty -->
+    <TextView
+        android:id="@+id/tvCompanyName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="Công ty ABC"
+        android:textColor="#66758C"
+        android:textSize="14sp" />
+
+    <!-- Ngày ứng tuyển -->
+    <TextView
+        android:id="@+id/tvApplicationDate"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="Ngày ứng tuyển: 14/11/2026"
+        android:textColor="#66758C"
+        android:textSize="13sp" />
+
+    <!-- Trạng thái đơn -->
+    <TextView
+        android:id="@+id/tvApplicationStatus"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:paddingStart="12dp"
+        android:paddingEnd="12dp"
+        android:paddingTop="6dp"
+        android:paddingBottom="6dp"
+        android:text="Đang xử lý"
+        android:textColor="#175CD3"
+        android:textSize="12sp"
+        android:background="@drawable/bg_application_status" />
+
+    <!-- Nút rút đơn ứng tuyển -->
+    <Button
+        android:id="@+id/btnWithdrawApplication"
+        android:layout_width="wrap_content"
+        android:layout_height="48dp"
+        android:layout_marginTop="12dp"
+        android:text="Rút đơn"
+        android:textAllCaps="false"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#DC2626" />
+
+    <!-- Nút đánh giá công ty -->
+    <Button
+        android:id="@+id/btnReviewCompany"
+        android:layout_width="wrap_content"
+        android:layout_height="40dp"
+        android:layout_marginTop="8dp"
+        android:text="Đánh giá công ty"
+        android:textAllCaps="false"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#2563EB"
+        android:visibility="gone" />
+
+</LinearLayout>

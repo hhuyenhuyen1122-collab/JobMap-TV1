@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+
+    <!--
+        solid: Màu nền của ô tìm kiếm.
+        #F2F6FF là màu xanh rất nhạt,
+        gần với thiết kế Figma.
+    -->
+    <solid android:color="#F2F6FF" />
+
+    <!--
+        corners: Bo tròn 4 góc.
+        radius càng lớn thì góc càng tròn.
+    -->
+    <corners android:radius="12dp" />
+
+    <!--
+        stroke: Đường viền xung quanh ô tìm kiếm.
+        width: Độ dày đường viền.
+        color: Màu xanh xám nhạt.
+    -->
+    <stroke
+        android:width="1dp"
+        android:color="#E4ECF8" />
+
+</shape>

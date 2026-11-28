@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginHorizontal="16dp"
+    android:layout_marginTop="8dp"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="@drawable/bg_notification_item">
+
+    <!-- Tiêu đề thông báo -->
+    <TextView
+        android:id="@+id/tvNotificationTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Lịch phỏng vấn"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:textColor="#222222" />
+
+    <!-- Nội dung thông báo -->
+    <TextView
+        android:id="@+id/tvNotificationMessage"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:text="Công ty XYZ đã mời bạn tham gia phỏng vấn."
+        android:textSize="14sp"
+        android:textColor="#555555" />
+
+    <!-- Thời gian nhận -->
+    <TextView
+        android:id="@+id/tvNotificationTime"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="13/11/2026 - 15:00"
+        android:textSize="12sp"
+        android:textColor="#888888" />
+
+    <!-- Trạng thái chưa đọc -->
+    <TextView
+        android:id="@+id/tvUnreadBadge"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="Chưa đọc"
+        android:textSize="12sp"
+        android:textStyle="bold"
+        android:textColor="#2563EB" />
+
+</LinearLayout>

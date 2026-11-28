@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+
+    <!-- Nền xanh xám nhạt -->
+    <solid android:color="#EDF2FA" />
+
+    <!-- Bo tròn giống tab được chọn -->
+    <corners android:radius="24dp" />
+
+</shape>

@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:background="#FFFFFF">
+
+    <!-- Tiêu đề màn hình -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Đánh giá công ty"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="#172B4D" />
+
+    <!-- Tên công việc -->
+    <TextView
+        android:id="@+id/tvReviewJobTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:text="Android Developer Intern"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="#172B4D" />
+
+    <!-- Tên công ty -->
+    <TextView
+        android:id="@+id/tvReviewCompanyName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:text="Công ty ABC"
+        android:textSize="14sp"
+        android:textColor="#65758B" />
+
+    <!-- Tiêu đề đánh giá -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="28dp"
+        android:gravity="center"
+        android:text="Mức độ hài lòng"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="#172B4D" />
+
+    <!-- Thanh đánh giá 5 sao -->
+    <RatingBar
+        android:id="@+id/rbReviewRating"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_marginTop="8dp"
+        android:numStars="5"
+        android:stepSize="1"
+        android:rating="0"
+        android:isIndicator="false"
+        android:progressTint="#FBBF24" />
+
+    <!-- Hiển thị số sao đã chọn -->
+    <TextView
+        android:id="@+id/tvRatingValue"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:text="0/5"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="#172B4D" />
+
+    <!-- Tiêu đề nhận xét -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:text="Nhận xét của bạn"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:textColor="#172B4D" />
+
+    <!-- Ô nhập nội dung nhận xét -->
+    <EditText
+        android:id="@+id/edtReviewComment"
+        android:layout_width="match_parent"
+        android:layout_height="120dp"
+        android:layout_marginTop="8dp"
+        android:gravity="top|start"
+        android:padding="12dp"
+        android:hint="Nhập nhận xét của bạn..."
+        android:inputType="textMultiLine"
+        android:textSize="14sp"
+        android:background="#F5F7FA" />
+
+    <!-- Nút gửi đánh giá -->
+    <Button
+        android:id="@+id/btnSubmitReview"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:text="Gửi đánh giá"
+        android:textAllCaps="false"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#2563EB" />
+
+    <!-- Nút hủy đánh giá -->
+    <Button
+        android:id="@+id/btnCancelReview"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="Hủy"
+        android:textAllCaps="false"
+        android:textColor="#172B4D"
+        android:backgroundTint="#E2E8F0" />
+
+</LinearLayout>

@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F5F7FA">
+
+    <!-- Tiêu đề màn hình -->
+    <TextView
+        android:id="@+id/tvRecommendTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp"
+        android:text="Việc gợi ý"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="#172B4D" />
+
+    <!-- Mô tả chức năng gợi ý -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingHorizontal="16dp"
+        android:paddingBottom="12dp"
+        android:text="Công việc phù hợp với kỹ năng, kinh nghiệm và vị trí của bạn."
+        android:textSize="14sp"
+        android:textColor="#65758B" />
+
+    <!-- Số lượng công việc được gợi ý -->
+    <TextView
+        android:id="@+id/tvRecommendCount"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingHorizontal="16dp"
+        android:text="5 công việc phù hợp"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:textColor="#2563EB" />
+
+    <!-- Danh sách công việc gợi ý -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvRecommendedJobs"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_marginTop="8dp"
+        android:paddingBottom="16dp"
+        android:clipToPadding="false"
+        tools:listitem="@layout/item_recommended_job" />
+
+</LinearLayout>
