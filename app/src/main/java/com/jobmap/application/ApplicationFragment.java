@@ -172,7 +172,7 @@ public class ApplicationFragment extends Fragment {
                     // Chuyển sang màn ứng tuyển
                     getParentFragmentManager()
                             .beginTransaction()
-                            .replace(R.id.fragmentContainer, applyFragment)
+                            .replace(R.id.main_container, applyFragment)
                             .addToBackStack(null)
                             .commit();
                 });

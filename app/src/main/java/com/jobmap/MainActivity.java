@@ -44,11 +44,17 @@ public class MainActivity extends BaseActivity implements HostNavigator {
             {"🏢", "Công ty", "com.jobmap.employer.CompanyProfileFragment"}};
 
     private static final String[][] CANDIDATE_TABS = {
-            {"🏠", "Trang chủ", "com.jobmap.job.ui.HomeFragment"},
-            {"💼", "Tìm việc", "com.jobmap.job.ui.JobListFragment"},
-            {"📍", "Bản đồ", "com.jobmap.map.MapJobsFragment"},
-            {"❤", "Đã lưu", "com.jobmap.favorite.SavedJobsFragment"},
-            {"👤", "Hồ sơ", "com.jobmap.profile.ProfileFragment"}};
+        {"🏠", "Trang chủ", "com.jobmap.job.ui.HomeFragment"},
+        {"💼", "Tìm việc", "com.jobmap.job.ui.JobListFragment"},
+        {"📍", "Bản đồ", "com.jobmap.map.MapJobsFragment"},
+        {"❤", "Đã lưu", "com.jobmap.favorite.SavedJobsFragment"},
+        {"👤", "Hồ sơ", "com.jobmap.profile.ProfileFragment"},
+
+        // Module 4
+        {"📄", "Đơn ứng tuyển", "com.jobmap.application.ApplicationFragment"},
+        {"✨", "Việc gợi ý", "com.jobmap.ai.RecommendFragment"},
+        {"🔔", "Thông báo", "com.jobmap.notification.NotificationFragment"}
+};
 
     private String[][] tabs;
     private TextView[] tabViews;

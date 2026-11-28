@@ -7,6 +7,7 @@ import android.widget.Toast;
 
 import com.jobmap.job.model.Job;
 import com.jobmap.job.ui.JobDetailActivity;
+import com.jobmap.application.ApplyActivity;
 import com.jobmap.map.DirectionsActivity;
 
 /** Gom các thao tác chuyển màn hình bằng Intent để Fragment/Activity gọi gọn. */
@@ -62,7 +63,14 @@ public final class Navigator {
 
     /** Điểm nối sang module Ứng tuyển của TV4. Thay phần thân bằng Intent mở ApplyActivity. */
     public static void openApply(Context context, Job job) {
-        // TODO(TV4): startActivity(new Intent(context, ApplyActivity.class).putExtra(EXTRA_JOB, job));
-        Toast.makeText(context, "Ứng tuyển: " + job.getTitle() + " (nối với module Ứng tuyển)", Toast.LENGTH_SHORT).show();
+    if (job == null) {
+        Toast.makeText(context, "Không tìm thấy thông tin công việc", Toast.LENGTH_SHORT).show();
+        return;
     }
+
+    Intent intent = new Intent(context, ApplyActivity.class);
+    intent.putExtra("jobTitle", job.getTitle());
+    intent.putExtra("companyName", job.getCompanyName());
+    context.startActivity(intent);
+}
 }

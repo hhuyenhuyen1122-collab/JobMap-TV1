@@ -4,6 +4,7 @@
     <uses-permission android:name="android.permission.INTERNET" />
     <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
     <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
 
     <application
         android:allowBackup="true"
@@ -42,5 +43,28 @@
         <activity android:name=".employer.JobDetailActivity" />
         <activity android:name=".employer.JobFormActivity" />
 
+    
+        <meta-data
+            android:name="com.google.firebase.messaging.default_notification_channel_id"
+            android:value="@string/jobmap_fcm_channel_id" />
+        <meta-data
+            android:name="com.google.firebase.messaging.default_notification_icon"
+            android:resource="@drawable/ic_jobmap_notification" />
+
+        <service
+            android:name=".notification.JobMapMessagingService"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="com.google.firebase.MESSAGING_EVENT" />
+            </intent-filter>
+        </service>
+
+        <activity
+            android:name=".application.ApplyActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".review.ReviewActivity"
+            android:exported="false" />
     </application>
 </manifest>

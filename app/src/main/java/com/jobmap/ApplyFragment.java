@@ -129,7 +129,7 @@ public class ApplyFragment extends Fragment {
                             getParentFragmentManager()
                                     .beginTransaction()
                                     .replace(
-                                            R.id.fragmentContainer,
+                                            R.id.main_container,
                                             new ApplicationFragment()
                                     )
                                     .commit();

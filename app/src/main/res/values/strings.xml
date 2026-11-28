@@ -1,3 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">JobMap</string>
+
+    <string name="jobmap_fcm_channel_id" translatable="false">jobmap_updates</string>
+    <string name="jobmap_fcm_channel_name">Cập nhật JobMap</string>
+    <string name="jobmap_fcm_fallback_body">Bạn có thông báo mới.</string>
+    <string name="app_application_title">&#x110;&#x1A1;n &#x1EE8;ng Tuy&#x1EC3;n</string>
+    <string name="app_application_search_hint">T&#xEC;m theo v&#x1ECB; tr&#xED;, c&#xF4;ng ty...</string>
+    <string name="app_application_filter_icon">&#x2637;</string>
+    <string name="application_stat_unavailable">&#x2014;</string>
 </resources>
