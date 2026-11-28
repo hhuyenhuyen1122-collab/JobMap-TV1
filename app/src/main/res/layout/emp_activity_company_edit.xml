@@ -1,0 +1,382 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/emp_bg"
+    android:fitsSystemWindows="true"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:background="@color/emp_surface"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingLeft="8dp"
+        android:paddingRight="16dp">
+
+        <TextView
+            android:id="@+id/emp_ce_back"
+            android:layout_width="44dp"
+            android:layout_height="44dp"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center"
+            android:text="←"
+            android:textColor="@color/emp_text"
+            android:textSize="22sp" />
+
+        <TextView
+            style="@style/emp_Title"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Chỉnh sửa hồ sơ" />
+
+        <TextView
+            android:id="@+id/emp_ce_save"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:clickable="true"
+            android:focusable="true"
+            android:padding="8dp"
+            android:text="Lưu thay đổi"
+            android:textColor="@color/emp_primary"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <FrameLayout
+                android:layout_width="match_parent"
+                android:layout_height="170dp">
+
+                <ImageView
+                    android:id="@+id/emp_ce_cover"
+                    android:layout_width="match_parent"
+                    android:layout_height="140dp"
+                    android:background="#BFDBFE"
+                    android:scaleType="centerCrop" />
+
+                <TextView
+                    android:id="@+id/emp_ce_btn_cover"
+                    style="@style/emp_BtnTonal"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="top|end"
+                    android:layout_margin="10dp"
+                    android:minHeight="36dp"
+                    android:text="📷 Đổi ảnh bìa" />
+
+                <ImageView
+                    android:id="@+id/emp_ce_logo"
+                    android:layout_width="80dp"
+                    android:layout_height="80dp"
+                    android:layout_gravity="bottom|start"
+                    android:layout_marginLeft="16dp"
+                    android:background="@drawable/emp_bg_card"
+                    android:padding="4dp"
+                    android:scaleType="centerCrop" />
+
+                <TextView
+                    android:id="@+id/emp_ce_btn_logo"
+                    style="@style/emp_BtnTonal"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="bottom|start"
+                    android:layout_marginLeft="108dp"
+                    android:layout_marginBottom="8dp"
+                    android:minHeight="36dp"
+                    android:text="📷 Đổi logo" />
+            </FrameLayout>
+
+            <LinearLayout
+                style="@style/emp_Card"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_margin="16dp"
+                android:orientation="vertical">
+
+                <TextView
+                    style="@style/emp_SectionTitle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Thông tin cơ bản" />
+
+                <TextView
+                    style="@style/emp_Label"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:text="Tên công ty đăng ký kinh doanh *" />
+
+                <EditText
+                    android:id="@+id/emp_ce_name"
+                    style="@style/emp_Input"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:inputType="textCapWords" />
+
+                <TextView
+                    style="@style/emp_Label"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:text="Tên viết tắt / thương hiệu hiển thị" />
+
+                <EditText
+                    android:id="@+id/emp_ce_short"
+                    style="@style/emp_Input"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:inputType="textCapWords" />
+
+                <TextView
+                    style="@style/emp_Label"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:text="Mã số thuế (MST)" />
+
+                <EditText
+                    android:id="@+id/emp_ce_tax"
+                    style="@style/emp_Input"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:inputType="number" />
+
+                <TextView
+                    android:id="@+id/emp_ce_tax_note"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:text="✔ MST đã được xác thực nên không thể sửa"
+                    android:textColor="@color/emp_success"
+                    android:textSize="12sp"
+                    android:visibility="gone" />
+
+                <TextView
+                    style="@style/emp_Label"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:text="Lĩnh vực hoạt động chính" />
+
+                <Spinner
+                    android:id="@+id/emp_ce_industry"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:background="@drawable/emp_bg_input" />
+
+                <TextView
+                    style="@style/emp_Label"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:text="Quy mô nhân sự" />
+
+                <Spinner
+                    android:id="@+id/emp_ce_size"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:background="@drawable/emp_bg_input" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:orientation="horizontal">
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginRight="6dp"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <TextView
+                            style="@style/emp_Label"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Năm thành lập" />
+
+                        <EditText
+                            android:id="@+id/emp_ce_year"
+                            style="@style/emp_Input"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:inputType="number"
+                            android:maxLength="4" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="6dp"
+                        android:layout_weight="2"
+                        android:orientation="vertical">
+
+                        <TextView
+                            style="@style/emp_Label"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Website công ty" />
+
+                        <EditText
+                            android:id="@+id/emp_ce_web"
+                            style="@style/emp_Input"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:inputType="textUri" />
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+
+            <LinearLayout
+                style="@style/emp_Card"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="16dp"
+                android:layout_marginRight="16dp"
+                android:layout_marginBottom="16dp"
+                android:orientation="vertical">
+
+                <TextView
+                    style="@style/emp_SectionTitle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Địa chỉ và tọa độ JobMap" />
+
+                <TextView
+                    style="@style/emp_Label"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:text="Địa chỉ trụ sở chính" />
+
+                <EditText
+                    android:id="@+id/emp_ce_address"
+                    style="@style/emp_Input"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:inputType="textMultiLine|textCapSentences"
+                    android:minLines="2" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:orientation="horizontal">
+
+                    <EditText
+                        android:id="@+id/emp_ce_lat"
+                        style="@style/emp_Input"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginRight="6dp"
+                        android:layout_weight="1"
+                        android:hint="Vĩ độ (lat)"
+                        android:inputType="numberSigned|numberDecimal" />
+
+                    <EditText
+                        android:id="@+id/emp_ce_lng"
+                        style="@style/emp_Input"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="6dp"
+                        android:layout_weight="1"
+                        android:hint="Kinh độ (lng)"
+                        android:inputType="numberSigned|numberDecimal" />
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/emp_ce_btn_map"
+                    style="@style/emp_BtnTonal"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:text="📍  Xem vị trí trên bản đồ" />
+            </LinearLayout>
+
+            <LinearLayout
+                style="@style/emp_Card"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="16dp"
+                android:layout_marginRight="16dp"
+                android:layout_marginBottom="16dp"
+                android:orientation="vertical">
+
+                <TextView
+                    style="@style/emp_SectionTitle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Giới thiệu doanh nghiệp" />
+
+                <EditText
+                    android:id="@+id/emp_ce_desc"
+                    style="@style/emp_Input"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:gravity="top"
+                    android:hint="Giới thiệu về văn hóa, giá trị cốt lõi..."
+                    android:inputType="textMultiLine|textCapSentences"
+                    android:minLines="5" />
+
+                <TextView
+                    style="@style/emp_SectionTitle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    android:text="Phúc lợi nổi bật" />
+
+                <EditText
+                    android:id="@+id/emp_ce_benefits"
+                    style="@style/emp_Input"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:gravity="top"
+                    android:hint="Mỗi dòng một phúc lợi"
+                    android:inputType="textMultiLine|textCapSentences"
+                    android:minLines="4" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/emp_surface"
+        android:orientation="horizontal"
+        android:padding="12dp">
+
+        <TextView
+            android:id="@+id/emp_ce_btn_cancel"
+            style="@style/emp_BtnOutline"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginRight="6dp"
+            android:layout_weight="1"
+            android:text="Hủy bỏ" />
+
+        <TextView
+            android:id="@+id/emp_ce_btn_save"
+            style="@style/emp_BtnPrimary"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="6dp"
+            android:layout_weight="2"
+            android:text="Lưu hồ sơ công ty" />
+    </LinearLayout>
+</LinearLayout>

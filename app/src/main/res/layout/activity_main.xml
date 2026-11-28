@@ -1,24 +1,26 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Khung điều hướng: FrameLayout chứa Fragment + thanh điều hướng dưới -->
+<!-- Thay thế activity_main.xml mặc định của project. Khung chứa Fragment + thanh tab dưới (tab dựng bằng code trong MainActivity). -->
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
+    android:background="#F8FAFC"
     android:orientation="vertical">
 
     <FrameLayout
-        android:id="@+id/container"
+        android:id="@+id/main_container"
         android:layout_width="match_parent"
         android:layout_height="0dp"
         android:layout_weight="1" />
 
-    <com.google.android.material.bottomnavigation.BottomNavigationView
-        android:id="@+id/bottomNav"
+    <View
         android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:background="@color/jm_white"
-        app:itemIconTint="@color/jm_primary_dark"
-        app:itemTextColor="@color/jm_primary_dark"
-        app:labelVisibilityMode="labeled"
-        app:menu="@menu/jm_menu_bottom_nav" />
+        android:layout_height="1dp"
+        android:background="#E2E8F0" />
+
+    <LinearLayout
+        android:id="@+id/main_bottom_bar"
+        android:layout_width="match_parent"
+        android:layout_height="64dp"
+        android:background="#FFFFFF"
+        android:orientation="horizontal" />
 </LinearLayout>

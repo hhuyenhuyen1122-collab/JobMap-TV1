@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="emp_primary">#2563EB</color>
+    <color name="emp_primary_dark">#1D4ED8</color>
+    <color name="emp_bg">#F8FAFC</color>
+    <color name="emp_surface">#FFFFFF</color>
+    <color name="emp_container">#EBF3FE</color>
+    <color name="emp_outline">#E2E8F0</color>
+    <color name="emp_outline_strong">#CBD5E1</color>
+    <color name="emp_text">#0F172A</color>
+    <color name="emp_text_secondary">#475569</color>
+    <color name="emp_text_hint">#94A3B8</color>
+    <color name="emp_success">#15803D</color>
+    <color name="emp_success_bg">#DCFCE7</color>
+    <color name="emp_warning">#B45309</color>
+    <color name="emp_warning_bg">#FEF3C7</color>
+    <color name="emp_danger">#DC2626</color>
+    <color name="emp_danger_bg">#FEE2E2</color>
+    <color name="emp_tag_bg">#F1F5F9</color>
+</resources>

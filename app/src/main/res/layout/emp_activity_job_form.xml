@@ -1,0 +1,544 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/emp_bg"
+    android:fitsSystemWindows="true"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:background="@color/emp_surface"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingLeft="8dp"
+        android:paddingRight="16dp">
+
+        <TextView
+            android:id="@+id/emp_jf_back"
+            android:layout_width="44dp"
+            android:layout_height="44dp"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center"
+            android:text="←"
+            android:textColor="@color/emp_text"
+            android:textSize="22sp" />
+
+        <TextView
+            android:id="@+id/emp_jf_header"
+            style="@style/emp_Title"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Đăng tin tuyển dụng" />
+
+        <TextView
+            android:id="@+id/emp_jf_btn_draft"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:clickable="true"
+            android:focusable="true"
+            android:padding="8dp"
+            android:text="Lưu nháp"
+            android:textColor="@color/emp_primary"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <!-- ====== Thông tin chung ====== -->
+            <LinearLayout
+                style="@style/emp_Card"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <TextView
+                    style="@style/emp_Label"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Tiêu đề công việc *" />
+
+                <EditText
+                    android:id="@+id/emp_jf_title"
+                    style="@style/emp_Input"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="VD: Kỹ sư lập trình Android"
+                    android:inputType="textCapSentences" />
+
+                <TextView
+                    style="@style/emp_Label"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:text="Ngành nghề / Chuyên môn *" />
+
+                <Spinner
+                    android:id="@+id/emp_jf_category"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:background="@drawable/emp_bg_input" />
+
+                <TextView
+                    style="@style/emp_Label"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:text="Cấp bậc tuyển dụng * (chọn một hoặc nhiều)" />
+
+                <GridLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:columnCount="2">
+
+                    <CheckBox
+                        android:id="@+id/emp_jf_lv0"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_columnWeight="1"
+                        android:text="Thực tập sinh" />
+
+                    <CheckBox
+                        android:id="@+id/emp_jf_lv1"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_columnWeight="1"
+                        android:text="Fresher" />
+
+                    <CheckBox
+                        android:id="@+id/emp_jf_lv2"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_columnWeight="1"
+                        android:text="Junior" />
+
+                    <CheckBox
+                        android:id="@+id/emp_jf_lv3"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_columnWeight="1"
+                        android:text="Middle" />
+
+                    <CheckBox
+                        android:id="@+id/emp_jf_lv4"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_columnWeight="1"
+                        android:text="Senior" />
+
+                    <CheckBox
+                        android:id="@+id/emp_jf_lv5"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_columnWeight="1"
+                        android:text="Trưởng nhóm" />
+                </GridLayout>
+
+                <TextView
+                    style="@style/emp_Label"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:text="Hình thức làm việc *" />
+
+                <RadioGroup
+                    android:id="@+id/emp_jf_type"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <RadioButton
+                        android:id="@+id/emp_jf_type_full"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:checked="true"
+                        android:text="Toàn thời gian" />
+
+                    <RadioButton
+                        android:id="@+id/emp_jf_type_part"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Bán thời gian" />
+
+                    <RadioButton
+                        android:id="@+id/emp_jf_type_intern"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Thực tập" />
+
+                    <RadioButton
+                        android:id="@+id/emp_jf_type_remote"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Remote" />
+                </RadioGroup>
+            </LinearLayout>
+
+            <!-- ====== Mức lương ====== -->
+            <LinearLayout
+                style="@style/emp_Card"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:orientation="vertical">
+
+                <TextView
+                    style="@style/emp_SectionTitle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Mức lương dự kiến (triệu VNĐ / tháng)" />
+
+                <RadioGroup
+                    android:id="@+id/emp_jf_salary_mode"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <RadioButton
+                        android:id="@+id/emp_jf_mode_range"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:checked="true"
+                        android:text="Khoảng lương" />
+
+                    <RadioButton
+                        android:id="@+id/emp_jf_mode_negotiable"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="16dp"
+                        android:text="Thỏa thuận" />
+                </RadioGroup>
+
+                <LinearLayout
+                    android:id="@+id/emp_jf_salary_box"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <EditText
+                        android:id="@+id/emp_jf_min"
+                        style="@style/emp_Input"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginRight="6dp"
+                        android:layout_weight="1"
+                        android:hint="Từ"
+                        android:inputType="number"
+                        android:maxLength="4" />
+
+                    <EditText
+                        android:id="@+id/emp_jf_max"
+                        style="@style/emp_Input"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="6dp"
+                        android:layout_weight="1"
+                        android:hint="Đến"
+                        android:inputType="number"
+                        android:maxLength="4" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        style="@style/emp_Body"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="Hiển thị mức lương công khai" />
+
+                    <androidx.appcompat.widget.SwitchCompat
+                        android:id="@+id/emp_jf_show_salary"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:checked="true" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- ====== Vị trí ====== -->
+            <LinearLayout
+                style="@style/emp_Card"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:orientation="vertical">
+
+                <TextView
+                    style="@style/emp_SectionTitle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="📍 Vị trí làm việc (hiển thị trên bản đồ JobMap)" />
+
+                <EditText
+                    android:id="@+id/emp_jf_address"
+                    style="@style/emp_Input"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:hint="Địa chỉ làm việc"
+                    android:inputType="textMultiLine|textCapSentences"
+                    android:minLines="2" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:orientation="horizontal">
+
+                    <EditText
+                        android:id="@+id/emp_jf_lat"
+                        style="@style/emp_Input"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginRight="4dp"
+                        android:layout_weight="1"
+                        android:hint="Vĩ độ"
+                        android:inputType="numberSigned|numberDecimal" />
+
+                    <EditText
+                        android:id="@+id/emp_jf_lng"
+                        style="@style/emp_Input"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="4dp"
+                        android:layout_marginRight="4dp"
+                        android:layout_weight="1"
+                        android:hint="Kinh độ"
+                        android:inputType="numberSigned|numberDecimal" />
+
+                    <EditText
+                        android:id="@+id/emp_jf_radius"
+                        style="@style/emp_Input"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="4dp"
+                        android:layout_weight="1"
+                        android:hint="Bán kính km"
+                        android:inputType="number"
+                        android:maxLength="3" />
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/emp_jf_btn_map"
+                    style="@style/emp_BtnTonal"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:text="Xem vị trí trên bản đồ" />
+            </LinearLayout>
+
+            <!-- ====== Nội dung ====== -->
+            <LinearLayout
+                style="@style/emp_Card"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:orientation="vertical">
+
+                <TextView
+                    style="@style/emp_Label"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Mô tả công việc *" />
+
+                <EditText
+                    android:id="@+id/emp_jf_desc"
+                    style="@style/emp_Input"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="top"
+                    android:hint="Nhiệm vụ chính, phạm vi dự án..."
+                    android:inputType="textMultiLine|textCapSentences"
+                    android:minLines="4" />
+
+                <TextView
+                    style="@style/emp_Label"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:text="Yêu cầu ứng viên *" />
+
+                <EditText
+                    android:id="@+id/emp_jf_req"
+                    style="@style/emp_Input"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="top"
+                    android:hint="Kỹ năng, kinh nghiệm..."
+                    android:inputType="textMultiLine|textCapSentences"
+                    android:minLines="4" />
+
+                <TextView
+                    style="@style/emp_Label"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:text="Quyền lợi và đãi ngộ" />
+
+                <EditText
+                    android:id="@+id/emp_jf_benefit"
+                    style="@style/emp_Input"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="top"
+                    android:hint="Thưởng, bảo hiểm, phụ cấp..."
+                    android:inputType="textMultiLine|textCapSentences"
+                    android:minLines="3" />
+            </LinearLayout>
+
+            <!-- ====== Số lượng và hạn nộp ====== -->
+            <LinearLayout
+                style="@style/emp_Card"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:layout_marginBottom="12dp"
+                android:orientation="vertical">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginRight="6dp"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <TextView
+                            style="@style/emp_Label"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Số lượng tuyển" />
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:gravity="center_vertical"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                android:id="@+id/emp_jf_minus"
+                                style="@style/emp_BtnOutline"
+                                android:layout_width="44dp"
+                                android:layout_height="wrap_content"
+                                android:paddingLeft="0dp"
+                                android:paddingRight="0dp"
+                                android:text="−"
+                                android:textSize="20sp" />
+
+                            <TextView
+                                android:id="@+id/emp_jf_qty"
+                                style="@style/emp_Title"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                android:gravity="center"
+                                android:text="1" />
+
+                            <TextView
+                                android:id="@+id/emp_jf_plus"
+                                style="@style/emp_BtnOutline"
+                                android:layout_width="44dp"
+                                android:layout_height="wrap_content"
+                                android:paddingLeft="0dp"
+                                android:paddingRight="0dp"
+                                android:text="＋"
+                                android:textSize="20sp" />
+                        </LinearLayout>
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="6dp"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <TextView
+                            style="@style/emp_Label"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Hạn chót nhận hồ sơ" />
+
+                        <TextView
+                            android:id="@+id/emp_jf_deadline"
+                            style="@style/emp_Input"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:clickable="true"
+                            android:focusable="true"
+                            android:gravity="center_vertical" />
+                    </LinearLayout>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        style="@style/emp_Body"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="Tự động đóng tin khi đủ số lượng hoặc hết hạn" />
+
+                    <androidx.appcompat.widget.SwitchCompat
+                        android:id="@+id/emp_jf_auto_close"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:checked="true" />
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/emp_surface"
+        android:orientation="horizontal"
+        android:padding="12dp">
+
+        <TextView
+            android:id="@+id/emp_jf_btn_cancel"
+            style="@style/emp_BtnOutline"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginRight="6dp"
+            android:layout_weight="1"
+            android:text="Hủy" />
+
+        <TextView
+            android:id="@+id/emp_jf_btn_submit"
+            style="@style/emp_BtnPrimary"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="6dp"
+            android:layout_weight="2"
+            android:text="Đăng tin" />
+    </LinearLayout>
+</LinearLayout>

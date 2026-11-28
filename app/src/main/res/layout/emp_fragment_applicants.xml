@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/emp_bg"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/emp_surface"
+        android:orientation="vertical"
+        android:paddingLeft="16dp"
+        android:paddingTop="12dp"
+        android:paddingRight="16dp"
+        android:paddingBottom="12dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/emp_ap_back"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:clickable="true"
+                android:focusable="true"
+                android:gravity="center"
+                android:text="←"
+                android:textColor="@color/emp_text"
+                android:textSize="22sp"
+                android:visibility="gone" />
+
+            <TextView
+                style="@style/emp_Title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Quản lý ứng viên" />
+        </LinearLayout>
+
+        <TextView
+            style="@style/emp_Label"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:text="VỊ TRÍ ĐANG XEM"
+            android:textSize="11sp" />
+
+        <Spinner
+            android:id="@+id/emp_ap_spinner_job"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:background="@drawable/emp_bg_input" />
+
+        <EditText
+            android:id="@+id/emp_ap_search"
+            style="@style/emp_Input"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:hint="🔍  Tìm theo tên, chức danh, kỹ năng"
+            android:inputType="text"
+            android:maxLines="1" />
+
+        <HorizontalScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:scrollbars="none">
+
+            <LinearLayout
+                android:id="@+id/emp_ap_chips"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal" />
+        </HorizontalScrollView>
+    </LinearLayout>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/emp_outline" />
+
+    <TextView
+        android:id="@+id/emp_ap_count"
+        style="@style/emp_Label"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp" />
+
+    <ListView
+        android:id="@+id/emp_ap_list"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:clipToPadding="false"
+        android:divider="@null"
+        android:dividerHeight="0dp"
+        android:paddingBottom="16dp" />
+
+    <TextView
+        android:id="@+id/emp_ap_empty"
+        style="@style/emp_Body"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:padding="24dp"
+        android:text="Chưa có ứng viên phù hợp bộ lọc."
+        android:visibility="gone" />
+</LinearLayout>

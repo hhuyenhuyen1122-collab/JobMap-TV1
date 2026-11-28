@@ -1,0 +1,16 @@
+# Chạy MySQL nhanh:  docker compose up -d
+services:
+  mysql:
+    image: mysql:8.0
+    container_name: jobmap-mysql
+    restart: unless-stopped
+    environment:
+      MYSQL_ROOT_PASSWORD: root
+      MYSQL_DATABASE: jobmap
+    command: --character-set-server=utf8mb4 --collation-server=utf8mb4_unicode_ci
+    ports:
+      - "3306:3306"
+    volumes:
+      - jobmap-data:/var/lib/mysql
+volumes:
+  jobmap-data:

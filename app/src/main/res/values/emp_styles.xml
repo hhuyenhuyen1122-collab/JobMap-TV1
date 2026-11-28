@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Theme dành cho các Activity của module Employer (dùng AppCompat nên chạy được với mọi project) -->
+    <style name="Theme.JobMapEmployer" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="colorPrimary">@color/emp_primary</item>
+        <item name="colorPrimaryDark">@color/emp_primary_dark</item>
+        <item name="colorAccent">@color/emp_primary</item>
+        <item name="android:windowBackground">@color/emp_bg</item>
+    </style>
+
+    <style name="emp_Title">
+        <item name="android:textSize">20sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/emp_text</item>
+    </style>
+    <style name="emp_SectionTitle">
+        <item name="android:textSize">16sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/emp_text</item>
+    </style>
+    <style name="emp_Label">
+        <item name="android:textSize">13sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/emp_text_secondary</item>
+    </style>
+    <style name="emp_Body">
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">@color/emp_text_secondary</item>
+        <item name="android:lineSpacingExtra">3dp</item>
+    </style>
+    <style name="emp_Card">
+        <item name="android:background">@drawable/emp_bg_card</item>
+        <item name="android:padding">16dp</item>
+    </style>
+    <style name="emp_Input">
+        <item name="android:background">@drawable/emp_bg_input</item>
+        <item name="android:padding">12dp</item>
+        <item name="android:minHeight">48dp</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">@color/emp_text</item>
+        <item name="android:textColorHint">@color/emp_text_hint</item>
+    </style>
+    <style name="emp_Btn">
+        <item name="android:gravity">center</item>
+        <item name="android:minHeight">48dp</item>
+        <item name="android:paddingLeft">16dp</item>
+        <item name="android:paddingRight">16dp</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+    </style>
+    <style name="emp_BtnPrimary" parent="emp_Btn">
+        <item name="android:background">@drawable/emp_bg_btn_primary</item>
+        <item name="android:textColor">@android:color/white</item>
+    </style>
+    <style name="emp_BtnTonal" parent="emp_Btn">
+        <item name="android:background">@drawable/emp_bg_btn_tonal</item>
+        <item name="android:textColor">@color/emp_primary</item>
+    </style>
+    <style name="emp_BtnOutline" parent="emp_Btn">
+        <item name="android:background">@drawable/emp_bg_btn_outline</item>
+        <item name="android:textColor">@color/emp_text_secondary</item>
+    </style>
+    <style name="emp_BtnWarning" parent="emp_Btn">
+        <item name="android:background">@drawable/emp_bg_btn_warning</item>
+        <item name="android:textColor">@color/emp_warning</item>
+    </style>
+</resources>
